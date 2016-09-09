@@ -1,6 +1,11 @@
-# Welcome to the JaMuz wiki!
+   __                         
+   \ \  __ _  /\/\  _   _ ____
+    \ \/ _` |/    \| | | |_  /
+ /\_/ / (_| / /\/\ \ |_| |/ / 
+ \___/ \__,_\/    \/\__,_/___|
+                              
 
-## Still in alpha stage. 
+## Code is in ALPHA stage. 
 ### Wait a little for an out-of-the-box Beta version.
 
 
