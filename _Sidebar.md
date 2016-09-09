@@ -1,4 +1,4 @@
-Hey. Cool my on sidebar :)
+Hey. Cool my own sidebar :)
 
 [http://github.com/](GitHub (test))
 
