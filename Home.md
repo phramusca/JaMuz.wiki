@@ -7,9 +7,8 @@
              ╚════╝ ╚═╝  ╚═╝╚═╝     ╚═╝ ╚═════╝ ╚══════╝              
                                                                
 
-## Code is in ALPHA stage. 
-### Wait a little for an out-of-the-box Beta version.
 
+## <img src="https://github.com/phramusca/JaMuz/blob/master/data/icon/tag/Problème.jpg" width="48"> Code is in ALPHA stage.
 
 This is a pre-relase message. 
 
