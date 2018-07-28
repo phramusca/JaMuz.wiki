@@ -1,22 +1,2 @@
-Hey. Cool my own sidebar :)
-
-[http://github.com/](GitHub (test))
-
-Cooucou
-
 * [[Home]]
-* [[Overview]]
-* Main Features
- * [[Pluralization]]
- * [[Choose]]
- * [[Lists]]
- * [[Expressions and Nesting]]
-* Extra Features
- * [Console and StringBuilder](StringBuilder.AppendLineSmart, Console.Out.WriteLineSmart)
- * [TemplateFormatter](TemplateFormatter)
-* Additional Info
- * [[Creating your own extension]]
- * [[Performance]]
- * [Replaces `String.Format`](Compatibility with String.Format)
- * Pure C#, no dependencies
-* [[License]]
+* [License](https://github.com/phramusca/JaMuz/blob/master/LICENSE)
