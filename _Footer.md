@@ -1,1 +1,1 @@
-___ [Credits](../CREDITS.md) ___ [Contributing](../CONTRIBUTING.md) ___ [License](../LICENSE) ___ 
+___ [Credits](../blob/master/CREDITS.md) ___ [Contributing](../blob/master/CONTRIBUTING.md) ___ [License](../blob/master/LICENSE) ___ 
